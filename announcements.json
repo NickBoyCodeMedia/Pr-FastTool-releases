@@ -1,9 +1,13 @@
 {
   "items": [
     {
-      "id": "beta-boas-vindas",
-      "type": "beta",
-      "message": "Obrigado por participar do teste beta do Pr-FastTool! Esta é uma versão limitada, para testadores convidados."
+      "id": "oferta-natal-2026",
+      "type": "promo",
+      "message": "Oferta especial de Natal do Pr-FastTool!",
+      "button": "Ver oferta",
+      "url": "https://nickboyproduction.blogspot.com/",
+      "start": "2026-12-24T00:00:00Z",
+      "end": "2026-12-27T00:00:00Z"
     }
   ]
 }
