@@ -1,4 +1,11 @@
 {
+  "minVersion": "4.0.0",
+  "betaEndsAt": "2025-03-31T23:59:59-03:00",
+  "blockMessage": "Este beta terminou. Obrigado por testar!",
+  "announcement": {
+    "id": "beta-boas-vindas",
+    "text": "Obrigado por participar do teste beta do Pr-FastTool! Esta é uma versão limitada, para testadores convidados."
+  },
   "items": [
     {
       "id": "beta-boas-vindas",
