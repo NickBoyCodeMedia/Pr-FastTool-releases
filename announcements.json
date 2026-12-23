@@ -1,6 +1,6 @@
 {
   "minVersion": "4.0.0",
-  "betaEndsAt": "2025-03-31T23:59:59-03:00",
+  "betaEndsAt": "2027-03-31T23:59:59-03:00",
   "blockMessage": "Este beta terminou. Obrigado por testar!",
   "announcement": {
     "id": "beta-boas-vindas",
